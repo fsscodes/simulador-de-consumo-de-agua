@@ -1,0 +1,221 @@
+/* Variáveis */
+:root {
+  --font-family: Arial, sans-serif;
+
+  --bg: #e6f2ff;
+  --text: #333;
+
+  --primary: #4ca1af;
+  --primary-dark: #3b838a;
+
+  --card-bg: #fff;
+
+  --radius-sm: 5px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+
+  --shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+
+  --icon-banho: #1e90ff;
+  --icon-louca: #ffa500;
+  --icon-roupas: #32cd32;
+  --icon-dentes: #ff69b4;
+
+  --resultado-bg: #f0f8ff;
+  --resultado-border: #4ca1af;
+
+  --dica-bg: #d9f0f0;
+  --dica-border: #4ca1af;
+}
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  overflow-x: hidden;
+}
+
+body {
+  font-family: var(--font-family);
+  background: var(--bg);
+  color: var(--text);
+  display: flex;
+  flex-direction: column;
+  line-height: 1.5;
+}
+
+/* Header e Footer */
+header,
+footer {
+  background: var(--primary);
+  color: #fff;
+  text-align: center;
+  padding: 1rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+footer {
+  margin-top: auto;
+  flex-direction: column;
+}
+
+footer img {
+  width: 100px;
+}
+
+/* Main */
+main {
+  width: 100%;
+  max-width: 600px;
+  padding: 1rem;
+  margin: 2rem auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Card */
+.card {
+  background: var(--card-bg);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+  padding: 2rem;
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+/* Títulos */
+h1,
+h2 {
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.titulo {
+  font-size: 2.5rem;
+}
+
+/* Itens com Ícones */
+.banho,
+.louca,
+.roupas,
+.dentes {
+  font-size: 1.4rem;
+}
+
+.icon {
+  font-size: 1.5rem;
+}
+
+.banho .icon {
+  color: var(--icon-banho);
+}
+
+.louca .icon {
+  color: var(--icon-louca);
+}
+
+.roupas .icon {
+  color: var(--icon-roupas);
+}
+
+.dentes .icon {
+  color: var(--icon-dentes);
+}
+
+/* Inputs */
+.input-group {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.input-group label {
+  flex: 1;
+  font-weight: bold;
+}
+
+.input-field {
+  width: 100px;
+  padding: 0.4rem;
+  border: 1px solid #ccc;
+  border-radius: var(--radius-md);
+  font-size: 1.2rem;
+}
+
+/* Botão */
+.btn {
+  width: 100%;
+  padding: 0.8rem;
+  background: var(--primary);
+  color: #fff;
+  border: none;
+  border-radius: var(--radius-md);
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: var(--primary-dark);
+}
+
+/* Resultado */
+.resultado {
+  margin-top: 1rem;
+  padding: 1rem;
+  background: var(--resultado-bg);
+  border-left: 5px solid var(--resultado-border);
+  border-radius: var(--radius-md);
+}
+
+.dica {
+  margin-top: 0.5rem;
+  padding: 0.5rem 1rem;
+  background: var(--dica-bg);
+  border-left: 4px solid var(--dica-border);
+  border-radius: var(--radius-sm);
+
+  font-size: 1rem;
+}
+
+/* Responsivo */
+@media (max-width: 480px) {
+  .card {
+    padding: 1.5rem;
+  }
+
+  .input-group {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.3rem;
+  }
+
+  .input-group label {
+    font-size: 1rem;
+  }
+
+  .input-field {
+    width: 100%;
+  }
+
+  .titulo {
+    font-size: 1.8rem;
+  }
+
+  h2 {
+    font-size: 1.4rem;
+  }
+}
